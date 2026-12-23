@@ -1,37 +1,59 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06142B,45:0B3D91,100:00BFFF&height=190&section=header&text=Tanishq%20Ghadge&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Developer&descAlignY=60&descSize=20" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020817,50:0B3D91,100:00BFFF&height=160&section=header&text=Welcome%20to%20My%20Profile&fontSize=35&fontColor=FFFFFF&animation=fadeIn" width="100%"/>
 
-<table>
+<table border="0">
 <tr>
-<td width="28%" align="center">
-<img src="assets/profile.png" width="190" alt="Tanishq Ghadge"/>
-</td>
-<td width="72%">
-<h1>Hi, I'm Tanishq Ghadge 👋</h1>
-<h3>AI & Data Science Developer</h3>
+<td width="35%" align="center" valign="middle">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2800&pause=900&color=38BDF8&center=false&vCenter=true&width=520&lines=Building+intelligent+solutions;Developing+practical+applications;Exploring+AI%2C+Data+and+Cloud;Learning+%7C+Building+%7C+Innovating"/>
+<img src="./assets/file_00000000c3588211817a2259b8a553ca.png"
+     width="260"
+     alt="Tanishq Ghadge"/>
+     style="border-radius:50%;"/>
+
+</td>
+
+<td width="65%" valign="middle">
+
+<h1>
+Tanishq <font color="#38BDF8">Ghadge</font>
+</h1>
+
+<h2>AI & Data Science Developer</h2>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=2500&pause=800&color=38BDF8&width=480&lines=Building+Intelligent+Solutions;Developing+Real+World+Applications;Exploring+AI+%26+Machine+Learning;Learning+%7C+Building+%7C+Innovating"/>
 
 <br/><br/>
 
-🎓 B.Tech — Artificial Intelligence & Data Science<br/>
-🏫 Sanjivani University<br/>
+🎓 B.Tech – Artificial Intelligence & Data Science
+
+🏛️ Sanjivani University
+
 📍 Maharashtra, India
+
+💻 Software Development | AI | Data Engineering
 
 </td>
 </tr>
 </table>
 
+<br/>
+
 <a href="https://github.com/TanishqGhadge10">
-<img src="https://img.shields.io/badge/GitHub-TanishqGhadge10-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-My%20Profile-0B3D91?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://github.com/TanishqGhadge10?tab=repositories">
-<img src="https://img.shields.io/badge/Explore-My%20Repositories-0B3D91?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/EXPLORE-My%20Projects-007BFF?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
+<br/><br/>
+
+<img src="https://img.shields.io/badge/BUILD-LEARN-INNOVATE-06142B?style=for-the-badge"/>
+
 </div>
+
+---
 
 ---
 
